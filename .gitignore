@@ -1,0 +1,10 @@
+# 개인 문서 (공용 문서는 docs/ 바로 아래에 둔다)
+/docs/personal/
+
+# 개인별 Claude Code 설정
+/CLAUDE.local.md
+
+# 비밀값
+.env
+.env.*
+!.env.example
