@@ -96,7 +96,7 @@ cd api && ./gradlew test --tests '*클래스이름*'       # 테스트 하나
 
 ## Git
 
-- `main`, `develop`에 직접 push하지 않는다. 작업 브랜치를 만들고 `develop`으로 PR을 보낸다.
+- `main`, `dev`에 직접 push하지 않는다. 작업 브랜치를 만들고 `dev`으로 PR을 보낸다.
 - 브랜치: `feat/기능ID-짧은설명` (예: `feat/BILL-03-claim`), `fix/...`, `chore/...`
 - 커밋: `feat: 청구 표시 API 추가 (BILL-03)`
 - PR에는 기능 ID, 바뀐 내용, 테스트 방법을 적는다. 1명 이상 승인받고 머지한다.
