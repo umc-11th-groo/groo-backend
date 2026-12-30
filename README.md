@@ -42,7 +42,7 @@ Windows PowerShell에서는 `./gradlew` 대신 `.\gradlew.bat`을 씁니다.
 
 ## 코드 구조
 
-`api/src/main/java/com/groo` 아래를 도메인으로 나눕니다. 폴더는 해당 기능을 개발할 때 만듭니다.
+`api/src/main/java/com/groo` 아래를 도메인으로 나눕니다. 빈 폴더에는 `.gitkeep`이 있고, 첫 파일을 넣을 때 지웁니다.
 
 | 패키지 | 하는 일 | 파트 |
 |---|---|---|
